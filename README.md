@@ -18,7 +18,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,6,20&height=2&section=header" />
 
 <!-- ═══════════════════════════ SOBRE ═══════════════════════════ -->
-<h2 align="center">👨‍💻 Sobre</h2>
 
 <p align="center">
   Estudante de Análise e Desenvolvimento de Sistemas construindo aplicações end-to-end com <b>Java</b>, <b>Spring Boot</b>, <b>Angular</b> e <b>TypeScript</b>.<br/>
